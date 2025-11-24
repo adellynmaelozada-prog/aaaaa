@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <title>Bible Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+  <video autoplay muted loop id="background-video">
+    <source src="day.mp4" type="video/mp4" />
+  </video>
+
+  <div class="theme-toggle">
+    <input type="checkbox" id="themeSwitch" />
+    <label for="themeSwitch" class="switch">
+      <span class="sun">🌞</span>
+      <span class="moon">🌙</span>
+    </label>
+  </div>
+
+  <div class="container">
+    <div class="v-button">
+      <button class="ahh">
+        Your word is a lamp to my feet and a light to my path - Psalm 119:105
+      </button>
+    </div>
+
+    
+
+    <div class="chibi-group">
+      <img src="image copy.png" alt="Chibi 1" class="chibi small float" />
+      <img src="image copy 2.png" alt="Chibi 2" class="chibi medium float" />
+      <img src="image.png" alt="Chibi 3" class="chibi small float" />
+    </div>
+
+    <div class="button1">
+      <button class="btn" onclick="startQuiz()">Start Quiz</button>
+    </div>
+  </div>
+
+  <div class="button2">
+    <button class="btn" onclick="showAbout()">About</button>
+  </div>
+
+  <div class="right-section">
+    <div class="speech-bubble float">
+      <img src="Start.png" alt="Speech Bubble" />
+    </div>
+    <img src="ading.png" alt="Chibi Ade" class="chibi-big float" />
+  </div>
+
+  <div id="about-popup" class="popup">
+    <div class="popup-content">
+      <p>
+        Ready to become a Bible Master? This dynamic, educational quiz
+        will expand your understanding of the Bible. Answer questions
+        on key figures, events, and verses across the Old and New Testaments.
+        Challenge your memory and grow your faith in an entertaining,
+        fast-paced format. God bless your learning journey!
+      </p>
+      <button class="close-btn" onclick="closeAbout()">Close</button>
+    </div>
+  </div>
+
+
+  <div class="extra-content">
+    <button class="music-btn" id="musicToggle">
+      <img id="musicIcon" src="play.png" alt="Play" />
+    </button>
+
+    <audio id="bgMusic" loop autoplay>
+      <source src="music.mp3" type="audio/mpeg" />
+    </audio>
+  </div>
+
+
+  <div id="skinsModal" class="modal">
+    <div class="modal-content">
+      <h2>Choose Your Character</h2>
+      <div class="skins-grid">
+        <img src="ading.png" alt="Ading" onclick="selectSkin('ading.png')" />
+        <img src="aira.png" alt="Aira" onclick="selectSkin('aira.png')" />
+        <img src="boyseth.png" alt="Boyseth" onclick="selectSkin('boyseth.png')" />
+        <img src="cj.png" alt="CJ" onclick="selectSkin('cj.png')" />
+        <img src="clir.png" alt="Clir" onclick="selectSkin('clir.png')" />
+        <img src="daryl.png" alt="Daryl" onclick="selectSkin('daryl.png')" />
+        <img src="dex.png" alt="Dex" onclick="selectSkin('dex.png')" />
+        <img src="jeremisu.png" alt="Jeremisu" onclick="selectSkin('jeremisu.png')" />
+        <img src="jonjom.png" alt="Jonjom" onclick="selectSkin('jonjom.png')" />
+        <img src="mocs.png" alt="Mocs" onclick="selectSkin('mocs.png')" />
+        <img src="nat.png" alt="Nat" onclick="selectSkin('nat.png')" />
+      </div>
+      <button class="close-btn" onclick="closeSkins()">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
